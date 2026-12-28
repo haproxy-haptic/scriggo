@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/yuin/goldmark/v2 v2.2.0
+	github.com/yuin/goldmark/v2 v2.2.1
 	golang.org/x/mod v0.44.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/tools v0.54.0
